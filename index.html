@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayuda de Elegidos del Brillo</title>
+<meta name="theme-color" content="#150a26">
+<link rel="icon" href="icono.png">
+<style>
+:root{--noche:#150a26;--panel:#241640;--tinta:#fbeed5;--suave:#cdb7dd;--oro:#ffcf66;--linea:#4b3474}
+*{box-sizing:border-box}html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noche);color:var(--tinta);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:0 20px 72px}
+.portada{display:block;width:100%;height:auto;max-width:1024px;margin:0 auto}
+.idiomas{display:flex;gap:8px;margin:24px 0 8px}
+.idiomas a{padding:9px 16px;border:1px solid var(--linea);border-radius:8px;color:var(--suave);text-decoration:none}
+.idiomas a[aria-current]{background:var(--oro);border-color:var(--oro);color:#2b1606;font-weight:600}
+h1{font-size:30px;line-height:1.2;margin:24px 0 6px;text-wrap:balance}
+h2{font-size:20px;line-height:1.3;margin:32px 0 4px;color:var(--oro)}
+p{margin:6px 0 12px;max-width:65ch}.suave{color:var(--suave)}
+a{color:var(--oro);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:4px}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave)}
+[lang][hidden]{display:none}
+</style>
+</head>
+<body>
+<img class="portada" lang="es" src="portada-es.jpg" width="1024" height="500" alt="Elegidos del Brillo">
+<img class="portada" lang="en" src="portada-en.jpg" width="1024" height="500" alt="Chosen of the Glow" hidden>
+<main>
+<nav class="idiomas" aria-label="Idioma / Language"><a href="#es" data-l="es" lang="es">Español</a><a href="#en" data-l="en" lang="en">English</a></nav>
+<section lang="es" data-titulo="Ayuda de Elegidos del Brillo">
+<h1>Ayuda de Elegidos del Brillo</h1>
+<h2>¿Cómo se guarda la partida?</h2>
+<p>Se guarda sola al terminar cada estación y cuando sales del juego. También puedes abrir el menú del pueblo y tocar «Guardar ahora». Hay tres ranuras.</p>
+<h2>¿Cómo la paso a otro aparato?</h2>
+<p>En el menú, entra en Partidas y abre «Pasar una partida con un código». Copia el código y pégalo en ese mismo lugar en el otro aparato.</p>
+<h2>¿Cómo cambio el idioma?</h2>
+<p>Con el botón «English» de la portada o en Opciones. La partida sigue donde iba.</p>
+<h2>No oigo nada</h2>
+<p>Revisa que tu iPhone o iPad no esté en silencio y que el volumen de Música y Efectos esté arriba en Opciones.</p>
+<h2>Si borro el juego, ¿pierdo mi partida?</h2>
+<p>Sí. Las partidas viven en tu aparato. Antes de borrarlo, guarda el código de tu partida en una nota.</p>
+<h2>Quiero un reembolso</h2>
+<p>El cobro lo hace la tienda donde lo compraste. Si fue en la App Store, pídelo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h2>Algo falla</h2>
+<p>Escríbeme a <a href="mailto:irvin.rosales@live.com">irvin.rosales@live.com</a>. Cuéntame qué aparato usas, qué estabas haciendo y, si puedes, mándame una captura.</p>
+<footer><p><a href="privacidad.html" data-sigue="privacidad.html">Política de privacidad</a></p><p>© 2026 Irvin Rosales, El Salvador</p></footer>
+</section>
+<section lang="en" data-titulo="Chosen of the Glow help">
+<h1>Chosen of the Glow help</h1>
+<h2>How is my game saved?</h2>
+<p>It saves by itself at the end of every season and when you leave the game. You can also open the village menu and tap “Save now”. There are three slots.</p>
+<h2>How do I move it to another device?</h2>
+<p>Open the menu, go to Saved games and open “Move a saved game with a code”. Copy the code and paste it in the same place on the other device.</p>
+<h2>How do I change the language?</h2>
+<p>With the “Español” button on the title screen, or in Options. Your game continues where it was.</p>
+<h2>I can’t hear anything</h2>
+<p>Check that your iPhone or iPad isn’t in silent mode and that Music and Effects are turned up in Options.</p>
+<h2>If I delete the game, do I lose my progress?</h2>
+<p>Yes. Saved games live on your device. Before deleting it, keep the code for your game in a note.</p>
+<h2>I want a refund</h2>
+<p>The store where you bought the game handles payments. If it was the App Store, ask at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h2>Something isn’t working</h2>
+<p>Write to me at <a href="mailto:irvin.rosales@live.com">irvin.rosales@live.com</a>. Tell me which device you use, what you were doing and, if you can, send a screenshot.</p>
+<footer><p><a href="privacidad.html" data-sigue="privacidad.html">Privacy policy</a></p><p>© 2026 Irvin Rosales, El Salvador</p></footer>
+</section>
+</main>
+<script>
+(function(){var S=document.querySelectorAll('section[lang],img[lang]'),B=document.querySelectorAll('.idiomas a');
+function pon(k){S.forEach(function(s){s.hidden=s.lang!==k});B.forEach(function(b){if(b.dataset.l===k)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});document.documentElement.lang=k;document.title=document.querySelector('section[lang='+k+']').dataset.titulo;document.querySelectorAll('a[data-sigue]').forEach(function(a){a.href=a.getAttribute('data-sigue')+'#'+k})}
+var h=location.hash.slice(1);pon(h==='es'||h==='en'?h:/^es/i.test(navigator.language)?'es':'en');
+B.forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'','#'+b.dataset.l);pon(b.dataset.l)})})})();
+</script>
+</body>
+</html>
